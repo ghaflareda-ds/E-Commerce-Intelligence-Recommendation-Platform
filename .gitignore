@@ -3,8 +3,10 @@
 # We keep the folders (thanks to .gitkeep) but not the files.
 # ---------------------------------------------------------------
 data/raw/*
+data/interim/*
 data/processed/*
 !data/raw/.gitkeep
+!data/interim/.gitkeep
 !data/processed/.gitkeep
 
 # Trained models (binary files, re-created by running the notebooks)

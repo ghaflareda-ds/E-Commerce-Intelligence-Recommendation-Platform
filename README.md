@@ -5,7 +5,7 @@ An end-to-end Data Science and Machine Learning project built on the
 (Chen, D. (2012). Online Retail II [Dataset]. UCI Machine Learning Repository.
 https://doi.org/10.24432/C5CG6D, licence CC BY 4.0).
 
-> Status: **Phase 1, Lesson 1** (project setup, dataset acquisition and first inspection).
+> Status: **Phase 1, Lesson 2** (data types, missing values, typed Parquet copy).
 > This README grows with the project. The full portfolio README is written in Phase 12.
 
 ## Business scenario
@@ -25,6 +25,7 @@ We work as Data Scientists for a UK-based online retailer. The company wants to:
 
 ```
 data/raw/          original, untouched data (not committed to Git)
+data/interim/      typed but not yet cleaned data, Parquet (not committed to Git)
 data/processed/    cleaned analytical datasets (not committed to Git)
 notebooks/         one notebook per phase, written as learning material
 src/               reusable Python modules (functions move here when stable)
@@ -51,3 +52,4 @@ The notebook downloads the dataset into `data/raw/` the first time it runs.
 ## Lessons
 
 - [Phase 1 · Lesson 1 — Project setup and first look at the data](docs/lessons/phase1_lesson01_setup_and_first_look.md)
+- [Phase 1 · Lesson 2 — Data types and missing values](docs/lessons/phase1_lesson02_types_and_missing_values.md)
