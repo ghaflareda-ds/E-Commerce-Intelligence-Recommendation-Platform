@@ -1,0 +1,35 @@
+# ---------------------------------------------------------------
+# Data: raw and processed files are large and can be re-created.
+# We keep the folders (thanks to .gitkeep) but not the files.
+# ---------------------------------------------------------------
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Trained models (binary files, re-created by running the notebooks)
+models/*
+!models/.gitkeep
+
+# ---------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter auto-save copies
+.ipynb_checkpoints/
+
+# Virtual environments (if someone uses venv instead of conda)
+.venv/
+venv/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets: never commit these
+.env
