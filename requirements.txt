@@ -1,1 +1,6 @@
-pyarrow>=15.0,pandas,numpy,matplotlib,openpyxl,jupyterlab
+pandas
+numpy
+matplotlib
+openpyxl
+pyarrow>=15.0
+jupyterlab
