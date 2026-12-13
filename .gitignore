@@ -1,3 +1,6 @@
 data/raw/*
 data/interim/*
 data/processed/*
+
+.ipynb_checkpoints/
+.virtual_documents/
